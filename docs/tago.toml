@@ -1,0 +1,10 @@
+title       = "kuwo"
+baseURL     = "https://kuwo-cli.tamnd.com/"
+description = "Kuwo Music (酷我音乐) from the terminal"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/kuwo-cli"
